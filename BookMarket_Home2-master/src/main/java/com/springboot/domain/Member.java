@@ -1,5 +1,5 @@
 package com.springboot.domain;
-
+import
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -19,7 +19,7 @@ public class Member {
     
     @Column(unique = true)
     private String memberId;
-    
+
     private String password;
     
     private String name;   
